@@ -139,8 +139,6 @@ docker ps
 # 5. Test nginx is running
 curl http://192.168.x.x:8080
 
-# 6. Destroy — clean up everything
-terraform destroy
 ```
 
 ---
@@ -199,4 +197,4 @@ terraform.tfvars
 
 ## Related Projects
 
-- [ansible-rhel-baseline](https://github.com/ShubhamNegi06/ansible-rhel-baseline) — Ansible role for RHEL9 OS hardening and user provisioning
+- [ansible-infrastructure-automation](https://github.com/ShubhamNegi06/ansible-infrastructure-automation) — Ansible-based infrastructure automation project for provisioning servers, configuring SSH access and deploying NGINX using role-based architecture.
